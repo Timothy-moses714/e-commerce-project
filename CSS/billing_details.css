@@ -1,0 +1,249 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ffff;
+}
+.nav{
+    display:flex;
+    flex-direction: row;
+    font-size: 14px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    white-space: nowrap;
+}
+
+.nav-top{
+    padding:10px 10px 10px 20% ;
+}
+.nav-top a{
+    color: white;
+    text-decoration: underline;
+}
+.nav-side{
+    padding: 10px 7% 10px 27%;
+}
+.nav-side #language{
+    border: none;
+    font-size: 14px;
+    color: white;
+    background-color: black;
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 8% 20px 8%;
+    color: black;
+    box-shadow:0 4px 24px rgb(235, 233, 233);
+    background-color: #ffff;
+}
+.nav-bar p{
+    font-size: 18px;
+    font-weight: bold;
+}
+.nav-bar .tag{
+    padding-left: 7%;
+}
+.nav-bar .tag a{
+    padding-left: 20px;
+    text-decoration: none;
+    color: black;
+}
+.nav-bar .tag button{
+    padding-left: 20px;
+    border: none;
+    color: black;
+    background-color:#fefafa;
+}
+
+.nav-bar .search{
+    position: relative;
+    
+}
+.nav-bar .search input{
+    padding: 7px;
+    width: 130%;
+    border: none;
+    outline: none;
+    background-color: #e1dddd;
+    border-radius: 4px;
+   
+}
+.nav-bar .search img{
+   position: absolute;
+   transform: translate(65px);
+   right: 15px;
+   top: 5px;
+}
+
+.hero{
+    padding: 20px 9% 20px 8%;
+    display: flex;
+    
+}
+.hero p{
+    gap: 20px;
+}
+.container{
+    display: flex;
+    width: 100%;
+    padding: 10px 8% 30px 8%;
+    gap: 5%;
+
+}
+.container .main{
+    width: 50%;
+}
+.container .main h2{
+    font-size: 30px;
+}
+.container .main .input{
+    font-weight: light;
+    color: #5f5c5c;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+.container .main .input input{
+    padding: 10px;
+    width: 90%;
+    border: none;
+    outline: none;
+    background-color: #ccc;
+}
+.check{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+    font-size: 16px;
+    gap: 10px;
+}
+.check #box{
+    background-color: aqua;
+}
+
+.container  .sub-section{
+    width: 50%;
+    padding-top: 80px;
+}
+.container .sub-section .sections{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-right: 50px;
+}
+.container .sub-section .sections .section{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.container .sub-section .sector{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 50px 10px 0;
+    border-bottom: 3p
+    
+}
+.container .sub-section .sect{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-right: 50px;
+}
+.container .sub-section .radio{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    padding-right: 50px;
+}
+.container .sub-section .active{
+    display: flex;
+    gap: 5px;
+    padding-right: 10px;
+}
+.container .sub-section .details{
+    display: flex;
+    flex-direction: flex-start;
+    gap: 20%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    
+    
+}
+.container .sub-section .details input{
+    padding: 7px;
+    border: 2px solid #918c8c;
+    border-radius: 4px;
+    width: 50%;
+}
+.container .sub-section .details button{
+    padding: 7px;
+    background-color: #DB4444;
+    border-radius: 4px;
+    color: white;
+    width: 130%;
+    padding-left: 8%;
+}
+.container button{
+    padding: 7px;
+    width: 40%;
+    background-color: #DB4444;
+    color: white;
+    border-radius: 4px;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 8% 20px 8%;
+    color: white;
+    background-color: black;
+    flex-wrap: wrap;
+}
+.footer .foot h4{
+    padding: 20px 0 20px 0;
+    font-size: 18px;
+}
+.footer .foot h5{
+    font-size: 16px;
+    padding-bottom: 10px;
+}
+.footer .foot a{
+    color: white;
+    text-decoration: none;
+}
+.footer .foot .search{
+    position: relative;
+    padding-top: 3px;
+}
+.footer .foot .search .img{
+    position: absolute;
+    top: 8px;
+    transform: translate(10px);
+    right: 7px;
+}
+.footer .foot .search img{
+    width: 70%;
+}
+.footer .foot input{
+    padding: 7px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+.footer .foot .scanner{
+    display: flex;
+    gap: 5px;
+    padding-bottom: 20px;
+}
+.footer .foot .site{
+    display: flex;
+    justify-content: space-around;
+}

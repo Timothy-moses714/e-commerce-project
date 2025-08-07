@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #fefafa;
+}
+.nav{
+    display:flex;
+    flex-direction: row;
+    font-size: 14px;
+    text-align: center;
+    color: white;
+    background-color: black;
+    white-space: nowrap;
+}
+
+.nav-top{
+    padding:10px 10px 10px 20% ;
+}
+.nav-top a{
+    color: white;
+    text-decoration: underline;
+}
+.nav-side{
+    padding: 10px 7% 10px 27%;
+}
+.nav-side #language{
+    border: none;
+    font-size: 14px;
+    color: white;
+    background-color: black;
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 8% 20px 8%;
+    color: black;
+    box-shadow:0 4px 24px rgb(235, 233, 233);
+    background-color: #ffff;
+}
+.nav-bar p{
+    font-size: 18px;
+    font-weight: bold;
+}
+.nav-bar .tag{
+    padding-left: 7%;
+}
+.nav-bar .tag a{
+    padding-left: 20px;
+    text-decoration: none;
+    color: black;
+}
+.nav-bar .tag button{
+    padding-left: 20px;
+    border: none;
+    color: black;
+    background-color:#fefafa;
+}
+
+.nav-bar .search{
+    position: relative;
+}
+.nav-bar .search input{
+    padding: 7px;
+    width: 150%;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    background-color: #e4dfdf;
+   
+}
+.nav-bar .search img{
+   position: absolute;
+   transform: translate(80px);
+   right: 5px;
+   top: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+.footer{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 8% 20px 8%;
+    color: white;
+    background-color: black;
+    flex-wrap: wrap;
+}
+.footer .foot h4{
+    padding: 20px 0 20px 0;
+    font-size: 18px;
+}
+.footer .foot h5{
+    font-size: 16px;
+    padding-bottom: 10px;
+}
+.footer .foot a{
+    color: white;
+    text-decoration: none;
+}
+.footer .foot .search{
+    position: relative;
+    padding-top: 3px;
+}
+.footer .foot .search .img{
+    position: absolute;
+    top: 8px;
+    transform: translate(10px);
+    right: 7px;
+}
+.footer .foot .search img{
+    width: 70%;
+}
+.footer .foot input{
+    padding: 7px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+.footer .foot .scanner{
+    display: flex;
+    gap: 5px;
+    padding-bottom: 20px;
+}
+.footer .foot .site{
+    display: flex;
+    justify-content: space-around;
+}
